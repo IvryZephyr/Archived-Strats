@@ -1,7 +1,7 @@
 TDS:Loadout("EvolvedOperator", "Hacker", "Gatling Gun", "Mercenary Base", "Turret")
 TDS:Mode("Trial")
 
-TDS:VoteSkip(1, 3)
+TDS:VoteSkip(9)
 
 TDS:Place("EvolvedOperator", 11.97457218170166, 3.5999858379364014, 16.33145523071289)
 TDS:Place("EvolvedOperator", 9.819450378417969, 3.599992275238037, 15.003805160522461)
